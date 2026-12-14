@@ -72,3 +72,7 @@ npx @biomejs/biome@2.6.10 lint .
 This finishes in about half a second and reports the same single
 `noFloatingPromises` error in `src/index.ts`, which confirms that Biome resolves
 types from the generated `node_modules/dep0`.
+
+## AI Disclosure
+
+Much of the code in this repo was created by Claude (Fable 5.2). It was all human-reviewed. 
